@@ -43,5 +43,3 @@ More projects are on my [portfolio](https://aparcode.github.io/aparfolio/).
 ## What I'm into
 
 Applied AI and model evaluation, audio and music AI, retrieval and LLM agents, computer vision, and creative technology. Outside of tech, I make songs and remixes and do music-production challenges under my alias, **Illumidove**.
-
-I'm open to applied AI, ML and software engineering roles anywhere in the U.S.
